@@ -1,0 +1,1 @@
+The video synthesis station is a powerful part of the library, but requires some background knowledge to use effectively.
