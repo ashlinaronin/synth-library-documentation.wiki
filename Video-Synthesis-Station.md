@@ -27,7 +27,7 @@ TBD
 TBD
 
 ## r_e_c_u_r
-[r_e_c_u_r](https://github.com/langolierz/r_e_c_u_r/wiki) is an open-source DIY video sampler and effects processor built with a Raspberry Pi and a numeric keypad. You can use the 
+[r_e_c_u_r](https://github.com/langolierz/r_e_c_u_r/wiki) is an open-source DIY video sampler and effects processor built with a Raspberry Pi and a numeric keypad. 
 Basic commands:
 * TBD
 
