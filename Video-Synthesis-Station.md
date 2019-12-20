@@ -7,7 +7,8 @@ Just as you can synthesize audio signals using analog and digital circuitry, you
 
 ## Video Mixer
 Like an audio mixer, this device can be used to mix various video signals together. You can send 4 different video inputs into the mixer, and mix between them using a variety of snazzy 80s FX. 
-Transitions:
+
+__Transitions__:
 * Make sure the two video sources you want to mix are going into inputs A and B, or C and D, respectively. By default, the mixer is set up to transition between these two sets of inputs. Then, press the Fade / Dissolve button to set up the type of transition you want. Then, move the big crossfader switch to do the transition at your own speed, or press the Play button to have the mixer do it for you.
 
 ## Patch Bay
